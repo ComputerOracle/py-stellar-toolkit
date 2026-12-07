@@ -1,3 +1,13 @@
+# py-stellar-toolkit
+
+> **Derivative of [`StellarCN/py-stellar-base`](https://github.com/StellarCN/py-stellar-base)** (Apache License 2.0, original authors `overcat`, `Eno`, and contributors — see [LICENSE](LICENSE)).
+
+### Derivative Enhancements (`py-stellar-toolkit`)
+- **Hashable Horizon-Loaded Accounts (`Account.__hash__`):** Fixed `Account.__hash__` in `stellar_sdk/account.py` to hash `(self.account, self.sequence)` rather than unhashable `self.raw_data` dicts, restoring `set`/`dict` compatibility for accounts returned by `Server.load_account()`.
+- **Soroban Footprint & Event Inspector (`stellar_sdk.soroban_inspector`):** Added pure-Python `summarize_footprint()` and `format_diagnostic_event()` helpers exported at the top level of `stellar_sdk`.
+
+---
+
 # Stellar Python SDK
 
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/StellarCN/py-stellar-base/continuous-integration-workflow.yml?branch=main)](https://github.com/StellarCN/py-stellar-base/actions)

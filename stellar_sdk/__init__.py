@@ -31,6 +31,7 @@ from .server import *
 from .signer import *
 from .signer_key import *
 from .soroban_data_builder import *
+from .soroban_inspector import *
 from .soroban_server import *
 from .time_bounds import *
 from .transaction import *
